@@ -58,7 +58,7 @@ Then you need to have a free IP address in that subnet to set as a static addres
 
 ### EULA
 The End-User License Agrement (EULA) must be accepted before the server can start.  
-    The license terms for this product can be downloaded here: [EULA](https://ecostruxure-building-help.se.com/bms/Topics/Show.castle?id=14865)
+    The license terms for this product can be downloaded here: [EULA](https://ecostruxure-building-help.se.com/foresight/Topics/Show.castle?id=14865)
 
 ### Start
 
